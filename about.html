@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - HomeProductSearch</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" class="logo"><img src="assets/logo.png" alt="homeproductsearch"></a>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+               <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-nav-link nav-link" data-page="home">Home</a>
+    <a href="products.html" class="mobile-nav-link nav-link" data-page="products">Products</a>
+    <a href="about.html" class="mobile-nav-link nav-link" data-page="about">About</a>
+    <a href="contact.html" class="mobile-nav-link nav-link" data-page="contact">Contact</a>
+    </div>
+
+    <!-- CART MODAL -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <button class="close-btn" id="closeCart">✕</button>
+            <h2>Your Cart</h2>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0</span></strong>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <section class="about-page-header">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Transforming Houses into Homes Since 2018</p>
+        </div>
+    </section>
+
+    <!-- HERO STORY SECTION -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-hero-content">
+                <div class="about-hero-text" style="animation: fadeInUp 0.8s ease;">
+                    <h2>Our Story</h2>
+                    <p>HomeProductSearch was born from a simple idea: make quality home products accessible to everyone. Founded in 2018 by a team of home decor enthusiasts and e-commerce experts, we set out to create a platform where customers could find exactly what they needed without the hassle.</p>
+                    <p>What started as a small online store has grown into a trusted marketplace serving thousands of happy customers worldwide. Today, we're proud to offer a carefully curated selection of premium home products at prices that won't break the bank.</p>
+                </div>
+                <div class="about-hero-image" style="animation: fadeInUp 0.8s ease 0.2s both;">
+                    <div class="image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Our story">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mission-vision-grid">
+                <div class="mission-card" style="animation: fadeInUp 0.8s ease;">
+               
+                    <h3>Our Mission</h3>
+                    <p>To empower customers to create beautiful, functional living spaces by providing quality home products, exceptional service, and competitive pricing.</p>
+                </div>
+                <div class="vision-card" style="animation: fadeInUp 0.8s ease 0.1s both;">
+                    
+                    <h3>Our Vision</h3>
+                    <p>To be the most trusted and beloved home products marketplace, where every customer finds inspiration and joy in transforming their living space.</p>
+                </div>
+                <div class="values-card" style="animation: fadeInUp 0.8s ease 0.2s both;">
+              
+                    <h3>Our Values</h3>
+                    <p>Quality, honesty, customer-first approach, sustainability, and continuous innovation drive everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="about-why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose HomeProductSearch</h2>
+            <div class="why-choose-grid">
+                <div class="why-card" style="animation: fadeInUp 0.6s ease;">
+                    
+                    <h3>Premium Quality</h3>
+                    <p>Every product undergoes rigorous quality checks to ensure durability and satisfaction.</p>
+                </div>
+                <div class="why-card" style="animation: fadeInUp 0.6s ease 0.1s both;">
+                    
+                    <h3>Unbeatable Prices</h3>
+                    <p>We work directly with manufacturers to offer the best prices without compromising quality.</p>
+                </div>
+                <div class="why-card" style="animation: fadeInUp 0.6s ease 0.2s both;">
+                    
+                    <h3>Fast Shipping</h3>
+                    <p>Free shipping on orders over $50. Most items arrive within 5-7 business days.</p>
+                </div>
+                <div class="why-card" style="animation: fadeInUp 0.6s ease 0.3s both;">
+                    
+                    <h3>Customer Care</h3>
+                    <p>24/7 support team ready to help with any questions or concerns.</p>
+                </div>
+                <div class="why-card" style="animation: fadeInUp 0.6s ease 0.4s both;">
+                   
+                    <h3>Easy Returns</h3>
+                    <p>30-day money-back guarantee. No questions asked returns policy.</p>
+                </div>
+                <div class="why-card" style="animation: fadeInUp 0.6s ease 0.5s both;">
+                 
+                    <h3>Eco-Friendly</h3>
+                    <p>Committed to sustainability with eco-friendly packaging and product options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BY THE NUMBERS -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card" style="animation: fadeInUp 0.8s ease;">
+                    <div class="stat-number">50,000+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-card" style="animation: fadeInUp 0.8s ease 0.1s both;">
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">Products Available</div>
+                </div>
+                <div class="stat-card" style="animation: fadeInUp 0.8s ease 0.2s both;">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-card" style="animation: fadeInUp 0.8s ease 0.3s both;">
+                    <div class="stat-number">4.8/5</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Our Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item" style="animation: fadeInUp 0.6s ease;">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-content">
+                        <h3>Founded</h3>
+                        <p>HomeProductSearch launched with a vision to make quality home products accessible to everyone.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" style="animation: fadeInUp 0.6s ease 0.1s both;">
+                    <div class="timeline-year">2019</div>
+                    <div class="timeline-content">
+                        <h3>First 10,000 Customers</h3>
+                        <p>Reached a milestone of 10,000 satisfied customers across multiple countries.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" style="animation: fadeInUp 0.6s ease 0.2s both;">
+                    <div class="timeline-year">2021</div>
+                    <div class="timeline-content">
+                        <h3>Expanded to 150 Countries</h3>
+                        <p>Expanded international shipping to serve customers in over 150 countries worldwide.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" style="animation: fadeInUp 0.6s ease 0.3s both;">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h3>50,000+ Customers</h3>
+                        <p>Celebrated serving 50,000+ customers and maintaining a 4.8/5 customer rating.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" style="animation: fadeInUp 0.6s ease 0.4s both;">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h3>Green Initiative</h3>
+                        <p>Launched eco-friendly product line and sustainable packaging program.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMITMENT -->
+    <section class="commitment-section">
+        <div class="container">
+            <h2 class="section-title">Our Commitment</h2>
+            <div class="commitment-grid">
+                <div class="commitment-card">
+                    <h3>Quality Assurance</h3>
+                    <p>Every product is tested and verified before shipment to ensure it meets our strict quality standards.</p>
+                </div>
+                <div class="commitment-card">
+                    <h3>Customer Satisfaction</h3>
+                    <p>Your happiness is our priority. We offer 24/7 support and easy returns to ensure complete satisfaction.</p>
+                </div>
+                <div class="commitment-card">
+                    <h3>Sustainability</h3>
+                    <p>We're committed to protecting the environment through eco-friendly practices and sustainable products.</p>
+                </div>
+                <div class="commitment-card">
+                    <h3>Fair Pricing</h3>
+                    <p>We work directly with suppliers to offer competitive prices without hidden costs or surprise fees.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="about-cta">
+        <div class="container">
+            <h2>Ready to Transform Your Home?</h2>
+            <p>Join thousands of satisfied customers and discover the perfect products for your space.</p>
+            <button class="cta-btn-large" onclick="window.location.href='products.html'">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>About Us</h4>
+                    <p>HomeProductSearch is your ultimate destination for quality home products at great prices.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                   
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <a href="#">Returns Policy</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HomeProductSearch. All rights reserved. | Designed with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* ABOUT PAGE STYLES */
+        .about-page-header {
+            background: #363636;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        
+
+        .about-page-header .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .about-page-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* ABOUT HERO */
+        .about-hero {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .about-hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-hero-text h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .about-hero-text p {
+            font-size: 1rem;
+            color: #6b7280;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .image-placeholder {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            height: 400px;
+        }
+
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* MISSION VISION */
+        .mission-vision {
+            padding: 4rem 0;
+            background: var(--light-bg);
+        }
+
+        .mission-vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .mission-card,
+        .vision-card,
+        .values-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .mission-card:hover,
+        .vision-card:hover,
+        .values-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-10px);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .mission-card h3,
+        .vision-card h3,
+        .values-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .mission-card p,
+        .vision-card p,
+        .values-card p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        /* WHY CHOOSE */
+        .about-why-choose {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .why-choose-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(245, 158, 11, 0.05) 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-color);
+        }
+
+        .why-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-8px);
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(245, 158, 11, 0.1) 100%);
+        }
+
+        .why-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .why-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+        }
+
+        .why-card p {
+            color: #6b7280;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* TEAM SECTION */
+        .team-section {
+            padding: 4rem 0;
+            background: var(--light-bg);
+        }
+
+        .team-subtitle {
+            text-align: center;
+            color: #6b7280;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .team-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-10px);
+        }
+
+        .team-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background: var(--light-bg);
+        }
+
+        .team-info {
+            padding: 2rem;
+        }
+
+        .team-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            color: var(--text-dark);
+        }
+
+        .team-role {
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .team-bio {
+            color: #6b7280;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* STATS SECTION */
+        .stats-section {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%);
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: scale(1.05);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* TIMELINE */
+        .timeline-section {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: var(--primary-color);
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            padding-right: calc(50% + 2rem);
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            padding-left: calc(50% + 2rem);
+        }
+
+        .timeline-year {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary-color);
+            color: white;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            top: 0;
+            z-index: 10;
+            box-shadow: var(--shadow-md);
+        }
+
+        .timeline-content {
+            background: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        .timeline-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .timeline-content p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        /* COMMITMENT */
+        .commitment-section {
+            padding: 4rem 0;
+            background: var(--light-bg);
+        }
+
+        .commitment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .commitment-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary-color);
+        }
+
+        .commitment-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+
+        .commitment-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .commitment-card p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        /* CTA */
+        .about-cta {
+            background: #363636;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .about-cta h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .about-cta p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-btn-large {
+            background: white;
+            color: var(--secondary-color);
+            border: none;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn-large:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .about-page-header h1 {
+                font-size: 1.8rem;
+            }
+
+            .about-hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .image-placeholder {
+                height: 300px;
+            }
+
+            .timeline::before {
+                left: 0;
+            }
+
+            .timeline-year {
+                width: 60px;
+                height: 60px;
+                font-size: 0.9rem;
+                left: 0;
+            }
+
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                padding-left: 80px;
+                padding-right: 0;
+                text-align: left;
+            }
+
+            .mission-vision-grid,
+            .why-choose-grid,
+            .team-grid,
+            .commitment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-cta h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/about.js"></script>
+</body>
+</html>
